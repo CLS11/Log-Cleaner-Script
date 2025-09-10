@@ -1,8 +1,8 @@
 #!/bin/bash
 
 #Directory containing logs
-LOG_DIR = "/var/log"
-REPORT = "log_cleaner_report.txt"
+LOG_DIR="/var/log"
+REPORT="log_cleaner_report.txt"
 
 #Start log
 echo "Log Cleaner Report - $(date)" > "$REPORT"
